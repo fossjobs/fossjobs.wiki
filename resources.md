@@ -11,7 +11,7 @@ These resources provide overviews of funding mechanisms.
 
 These resources relate to internships.
 
-[ESA SOCIS](http://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
+[ESA SOCIS](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
 [FSF](https://www.fsf.org/volunteer/internships)
 [GNOME](https://wiki.gnome.org/Internships)
 [Google Code-In](https://codein.withgoogle.com/)
@@ -32,7 +32,7 @@ These resources aggregate jobs and present them to the public.
 [@JobsOpenSource](https://twitter.com/jobsopensource)
 [Linux Australia](https://www.linux.org.au/jobs)
 [LinuxJobs.fr](https://www.linuxjobs.fr/)
-[Open Source Design](http://opensourcedesign.net/jobs/)
+[Open Source Design](https://opensourcedesign.net/jobs/)
 
 # Freelancing
 
@@ -77,7 +77,7 @@ These organisations fund larger projects or list organisations who do.
 These resources advertise tasks backed by money contributed by multiple parties.
 
 [Bountysource](https://www.bountysource.com/)
-[FOSS Factory](http://www.fossfactory.org/)
+[FOSS Factory](https://www.fossfactory.org/)
 [FreedomSponsors](https://freedomsponsors.org/)
 [Ghostscript](https://ghostscript.com/Bug_bounty_program.html)
 [Gitcoin](https://gitcoin.co/)
