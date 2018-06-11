@@ -6,7 +6,6 @@ These resources provide overviews of funding mechanisms.
 
 [lemonade-stand](https://github.com/nayafia/lemonade-stand)
 [open-funding](https://github.com/ralphtheninja/open-funding)
-[Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
 
 # Internships
 
@@ -68,9 +67,10 @@ These organisations often hire people.
 
 # Grants
 
-These organisations fund larger projects.
+These organisations fund larger projects or list organisations who do.
 
 [Open Technology Fund](https://www.opentech.fund/)
+[Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
 
 # Bounties
 
