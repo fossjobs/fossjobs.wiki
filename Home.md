@@ -2,4 +2,4 @@ Welcome to the fossjobs wiki!
 
 This is a temporary space for collectively managed resources and links.
 
-* [[other foss job resources|job-resources]]
+* [[other resources for paid FLOSS work|resources]]
