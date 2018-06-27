@@ -71,6 +71,7 @@ These organisations fund larger projects or list organisations who do.
 
 [Open Technology Fund](https://www.opentech.fund/)
 [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
+[Clojurists Together](https://www.clojuriststogether.org/)
 
 # Bounties
 
