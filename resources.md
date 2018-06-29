@@ -21,7 +21,7 @@ These resources relate to internships.
 - [Rail Girls Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
-# Job aggregatorss
+# Job aggregators
 
 These resources aggregate jobs from various sources and present them to the public.
 
