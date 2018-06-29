@@ -4,35 +4,39 @@ All resources below are related to FLOSS in some way.
 
 These resources provide overviews of funding mechanisms.
 
-- [lemonade-stand](https://github.com/nayafia/lemonade-stand)
-- [open-funding](https://github.com/ralphtheninja/open-funding)
+- [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand)
+- [ralphtheninja/open-funding](https://github.com/ralphtheninja/open-funding)
 
 # Internships
 
 These resources relate to internships.
 
-- [ESA SOCIS](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
-- [FSF](https://www.fsf.org/volunteer/internships)
-- [GNOME](https://wiki.gnome.org/Internships)
+- [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
+- [FSF: Internships](https://www.fsf.org/volunteer/internships)
+- [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google Code-In](https://codein.withgoogle.com/)
 - [Google Summer of Code](https://summerofcode.withgoogle.com/)
-- [Igalia CEP](https://www.igalia.com/about-us/coding-experience)
+- [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/about-us/coding-experience)
 - [Outreachy](https://www.outreachy.org/)
-- [Rail Girls SoC](https://railsgirlssummerofcode.org/)
-- [Xorg EVoC](https://www.x.org/wiki/XorgEVoC/)
+- [Rail Girls Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
+- [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
-# Jobs
+# Job aggregatorss
 
-These resources aggregate jobs and present them to the public.
+These resources aggregate jobs from various sources and present them to the public.
 
-- [debian-jobs](https://lists.debian.org/debian-jobs/)
-- [freenode](https://jobs.freenode.net/)
-- [FSF](https://www.fsf.org/resources/jobs)
-- [HotLinuxJobs](https://www.hotlinuxjobs.com/)
+Generic free software jobs:
+- [FOSSJobs](https://www.fossjobs.net/) (this project!)
+- [jobs.freenode.net](https://jobs.freenode.net/)
+- [FSF: Free software jobs](https://www.fsf.org/resources/jobs)
 - [@JobsOpenSource](https://twitter.com/jobsopensource)
-- [Linux Australia](https://www.linux.org.au/jobs)
+- [Open Source Design jobs](https://opensourcedesign.net/jobs/)
+
+Linux-specific:
+- [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
+- [HotLinuxJobs](https://www.hotlinuxjobs.com/)
+- [Linux Australia: Job Postings](https://www.linux.org.au/jobs)
 - [LinuxJobs.fr](https://www.linuxjobs.fr/)
-- [Open Source Design](https://opensourcedesign.net/jobs/)
 
 # Freelancing
 
@@ -44,7 +48,7 @@ These organisations connect individuals with potential employers or customers.
 
 # Employment
 
-These organisations often hire people.
+These organisations work primarily with free software, and often hire people.
 
 - [Bootlin](https://bootlin.com/company/careers/)
 - [Canonical](https://www.canonical.com/careers/all-vacancies)
@@ -64,6 +68,7 @@ These organisations often hire people.
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tor Project](https://www.torproject.org/about/jobs.html)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
+- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
 
 # Grants
 
