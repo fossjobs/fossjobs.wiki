@@ -35,7 +35,7 @@ Generic free software jobs:
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
 - [HotLinuxJobs](https://www.hotlinuxjobs.com/)
-- [Linux Australia: Job Postings](https://www.linux.org.au/jobs)
+- [Linux Australia: Job Postings](https://www.linux.org.au/jobs) ([RSS feed](https://linux.org.au/jobs/feed))
 - [LinuxJobs.fr](https://www.linuxjobs.fr/)
 
 # Freelancing
@@ -58,7 +58,7 @@ These organisations work primarily with free software, and often hire people.
 - [Credativ](https://www.credativ.com/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
 - [Igalia](https://www.igalia.com/nc/about-us/)
-- [Linaro](https://linaro.recruiterbox.com/jobfeeds/Linaro)
+- [Linaro](https://www.linaro.org/careers/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [LWN](https://lwn.net/op/AuthorGuide.lwn)
 - [Mozilla](https://careers.mozilla.org/)
@@ -68,7 +68,7 @@ These organisations work primarily with free software, and often hire people.
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tor Project](https://www.torproject.org/about/jobs.html)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
-- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
+- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us) ([Twitter feed](https://twitter.com/wikimediaatwork))
 
 # Grants
 
