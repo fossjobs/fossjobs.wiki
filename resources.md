@@ -89,3 +89,9 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Gitcoin](https://gitcoin.co/)
 - [Status Open Bounty](https://openbounty.status.im/)
 - [Xiph](https://wiki.xiph.org/Bounties)
+
+# Open hardware
+
+These organisations work primarily with free hardware, and often hire people.
+
+- [Purism](https://puri.sm/jobs/)
