@@ -1,13 +1,13 @@
 All resources below are related to FLOSS in some way.
 
-# Overviews
+## Overviews
 
 These resources provide overviews of funding mechanisms.
 
 - [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand)
 - [ralphtheninja/open-funding](https://github.com/ralphtheninja/open-funding)
 
-# Internships
+## Internships
 
 These resources relate to internships.
 
@@ -21,7 +21,7 @@ These resources relate to internships.
 - [Rail Girls Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
-# Job aggregators
+## Job aggregators
 
 These resources aggregate jobs from various sources and present them to the public.
 
@@ -38,7 +38,7 @@ Linux-specific:
 - [Linux Australia: Job Postings](https://www.linux.org.au/jobs) ([RSS feed](https://linux.org.au/jobs/feed))
 - [LinuxJobs.fr](https://www.linuxjobs.fr/)
 
-# Freelancing
+## Freelancing
 
 These organisations connect individuals with potential employers or customers.
 
@@ -46,7 +46,7 @@ These organisations connect individuals with potential employers or customers.
 - [Linux Lancers](http://linux-lancers.com/)
 - [Samba support](https://www.samba.org/samba/support/)
 
-# Employment
+## Employment
 
 These organisations work primarily with free software, and often hire people.
 
@@ -70,7 +70,11 @@ These organisations work primarily with free software, and often hire people.
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
 - [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us) ([Twitter feed](https://twitter.com/wikimediaatwork))
 
-# Grants
+These organisations work primarily with free hardware, and often hire people.
+
+- [Purism](https://puri.sm/jobs/)
+
+## Grants
 
 These organisations fund larger projects or list organisations who do.
 
@@ -78,7 +82,7 @@ These organisations fund larger projects or list organisations who do.
 - [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
 
-# Bounties
+## Bounties
 
 These resources advertise tasks backed by money contributed by multiple parties.
 
@@ -89,9 +93,3 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Gitcoin](https://gitcoin.co/)
 - [Status Open Bounty](https://openbounty.status.im/)
 - [Xiph](https://wiki.xiph.org/Bounties)
-
-# Open hardware
-
-These organisations work primarily with free hardware, and often hire people.
-
-- [Purism](https://puri.sm/jobs/)
