@@ -56,6 +56,7 @@ These organisations work primarily with free software, and often hire people.
 - [Codethink](https://www.codethink.co.uk/join-us.html)
 - [Collabora](https://www.collabora.com/careers.html)
 - [Credativ](https://www.credativ.com/about/careers)
+- [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Linaro](https://www.linaro.org/careers/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
