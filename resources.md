@@ -61,6 +61,7 @@ These organisations work primarily with free software, and often hire people.
 - [Linaro](https://www.linaro.org/careers/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [LWN](https://lwn.net/op/AuthorGuide.lwn)
+- [MapBox](https://www.mapbox.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
