@@ -44,6 +44,7 @@ These organisations connect individuals with potential employers or customers.
 
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [Linux Lancers](http://linux-lancers.com/)
+- [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Samba support](https://www.samba.org/samba/support/)
 
 ## Employment
@@ -62,7 +63,6 @@ These organisations work primarily with free software, and often hire people.
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Linaro](https://www.linaro.org/careers/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
-- [LWN](https://lwn.net/op/AuthorGuide.lwn)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
