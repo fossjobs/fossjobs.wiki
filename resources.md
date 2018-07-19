@@ -20,9 +20,9 @@ These resources relate to internships.
 - [FSF: Internships](https://www.fsf.org/volunteer/internships)
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google Code-In](https://codein.withgoogle.com/)
-- [Google Summer of Code](https://summerofcode.withgoogle.com/)
+- [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/about-us/coding-experience)
-- [Outreachy](https://www.outreachy.org/)
+- [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
