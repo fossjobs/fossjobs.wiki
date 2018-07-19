@@ -2,10 +2,15 @@ All resources below are related to FLOSS in some way.
 
 ## Overviews
 
-These resources provide overviews of funding mechanisms.
+These resources provide overviews of funding mechanisms for open source work.
+They are similar to this page, but more detailed and comprehensive.
 
-- [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand)
-- [ralphtheninja/open-funding](https://github.com/ralphtheninja/open-funding)
+- [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand):
+  A handy guide to financial support for open source
+- [ralphtheninja/open-funding](https://github.com/ralphtheninja/open-funding):
+  A guide for researching ways of funding open source projects
+- [pybee/paying-the-piper](https://github.com/pybee/paying-the-piper):
+  A project for discussing ways to fund open source development
 
 ## Internships
 
