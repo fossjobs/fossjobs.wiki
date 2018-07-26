@@ -66,7 +66,7 @@ These organisations work primarily with free software, and often hire people.
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
 - [Igalia](https://www.igalia.com/nc/about-us/)
-- [Linaro](https://www.linaro.org/careers/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
+- [Linaro](https://www.linaro.org/about/join-us/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
