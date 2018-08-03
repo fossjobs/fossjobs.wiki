@@ -33,15 +33,23 @@ These resources aggregate jobs from various sources and present them to the publ
 Generic free software jobs:
 - [FOSSJobs](https://www.fossjobs.net/) (this project!)
 - [jobs.freenode.net](https://jobs.freenode.net/)
-- [FSF: Free software jobs](https://www.fsf.org/resources/jobs/) ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
+- [FSF: Free software jobs](https://www.fsf.org/resources/jobs/)
+  ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
 - [@JobsOpenSource](https://twitter.com/jobsopensource)
 - [Open Source Design jobs](https://opensourcedesign.net/jobs/)
+- ["Open Source" at StackOverflow Jobs](https://stackoverflow.com/jobs?q=%22open+source%22)
+  ([RSS feed](https://stackoverflow.com/jobs/feed?q=%22open+source%22))
+- ["Open Source" at GitHub Jobs](https://jobs.github.com/positions?description=%22open+source%22)
+  ([Atom feed](https://jobs.github.com/positions.atom?description=%22open+source%22))
 
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
 - [HotLinuxJobs](https://www.hotlinuxjobs.com/)
-- [Linux Australia: Job Postings](https://www.linux.org.au/jobs) ([RSS feed](https://linux.org.au/jobs/feed))
+- [Linux Australia: Job Postings](https://www.linux.org.au/jobs)
+  ([RSS feed](https://linux.org.au/jobs/feed))
 - [LinuxJobs.fr](https://www.linuxjobs.fr/)
+
+Generic job aggregators filter
 
 ## Freelancing
 
@@ -66,7 +74,8 @@ These organisations work primarily with free software, and often hire people.
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
 - [Igalia](https://www.igalia.com/nc/about-us/)
-- [Linaro](https://www.linaro.org/about/join-us/) ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
+- [Linaro](https://www.linaro.org/about/join-us/)
+  ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
@@ -76,7 +85,8 @@ These organisations work primarily with free software, and often hire people.
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tor Project](https://www.torproject.org/about/jobs.html)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
-- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us) ([Twitter feed](https://twitter.com/wikimediaatwork))
+- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
+  ([Twitter feed](https://twitter.com/wikimediaatwork))
 
 These organisations work primarily with free hardware, and often hire people.
 
