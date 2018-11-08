@@ -92,6 +92,7 @@ These organisations work primarily with free software, and often hire people.
 
 These organisations work primarily with free hardware, and often hire people.
 
+- [lowRISC](https://www.lowrisc.org/jobs/)
 - [Purism](https://puri.sm/jobs/)
 
 ## Grants
