@@ -67,14 +67,17 @@ These organisations connect individuals with potential employers or customers.
 These organisations work primarily with free software, and often hire people.
 
 - [Bootlin](https://bootlin.com/company/careers/)
+- [Boundless Geo](https://boundlessgeo.com/work-for-boundless/)
 - [Canonical](https://www.canonical.com/careers/all-vacancies)
 - [Catalyst](https://www.catalyst.net.nz/jobs)
 - [Chef](https://www.chef.io/careers/)
 - [Codethink](https://www.codethink.co.uk/join-us.html)
 - [Collabora](https://www.collabora.com/careers.html)
 - [Credativ](https://www.credativ.com/about/careers)
+- [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
+- [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Linaro](https://www.linaro.org/about/join-us/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
