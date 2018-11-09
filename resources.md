@@ -97,6 +97,7 @@ These organisations work primarily with free hardware, and often hire people.
 
 - [lowRISC](https://www.lowrisc.org/jobs/)
 - [Purism](https://puri.sm/jobs/)
+- [SiFive](https://www.sifive.com/jobs)
 
 ## Grants
 
