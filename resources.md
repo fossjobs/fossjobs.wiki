@@ -77,6 +77,7 @@ These organisations work primarily with free software, and often hire people.
 - [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
+- [Endocode](https://endocode.com/jobs/)
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Linaro](https://www.linaro.org/about/join-us/)
