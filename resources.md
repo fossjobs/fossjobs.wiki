@@ -117,5 +117,6 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [FreedomSponsors](https://freedomsponsors.org/)
 - [Ghostscript](https://ghostscript.com/Bug_bounty_program.html)
 - [Gitcoin](https://gitcoin.co/)
+- [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [Status Open Bounty](https://openbounty.status.im/)
 - [Xiph](https://wiki.xiph.org/Bounties)
