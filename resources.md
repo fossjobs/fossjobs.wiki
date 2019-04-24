@@ -22,6 +22,7 @@ These resources relate to internships.
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google: Code-In](https://codein.withgoogle.com/)
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
+- [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/about-us/coding-experience)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
