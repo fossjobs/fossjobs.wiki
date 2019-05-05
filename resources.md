@@ -30,6 +30,13 @@ These resources relate to internships.
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
+These organisations have unpaid mentoring programs:
+
+- [KDE](https://community.kde.org/Mentoring)
+- [Debian](https://wiki.debian.org/Mentoring)
+- [Fedora](https://fedoraproject.org/wiki/Mentors)
+- [Gentoo](https://wiki.gentoo.org/wiki/Project:Mentors)
+
 ## Job aggregators
 
 These resources aggregate jobs from various sources and present them to the public.
