@@ -17,7 +17,7 @@ They are similar to this page, but more detailed and comprehensive.
 These resources relate to internships.
 
 - [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
-- [FSF: Internships](https://www.fsf.org/volunteer/internships)
+- [FSF: Internships](https://www.fsf.org/volunteer/internships) (not paid by FSF but potential funding from other sources)
 - [FSFE: Internships](https://fsfe.org/contribute/internship)
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google: Code-In](https://codein.withgoogle.com/)
