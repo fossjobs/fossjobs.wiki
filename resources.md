@@ -75,6 +75,8 @@ These organisations connect individuals with potential employers or customers.
 
 These organisations work primarily with free software, and often hire people.
 
+- [Amarula Solutions](https://www.amarulasolutions.com/job-opportunities/)
+- [Baylibre](https://baylibre.com/careers/)
 - [Bootlin](https://bootlin.com/company/careers/)
 - [Boundless Geo](https://boundlessgeo.com/work-for-boundless/)
 - [Canonical](https://www.canonical.com/careers/all-vacancies)
@@ -91,9 +93,11 @@ These organisations work primarily with free software, and often hire people.
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Linaro](https://www.linaro.org/about/join-us/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
+- [Linutronix](https://linutronix.de/jobs/jobs.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
+- [Pengutronix](https://pengutronix.de/en/jobs.html)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
 - [SUSE](https://jobs.suse.com/search-jobs)
