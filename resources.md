@@ -101,7 +101,7 @@ These organisations work primarily with free software, and often hire people.
 - [Sentry](https://sentry.io/jobs/)
 - [SUSE](https://jobs.suse.com/search-jobs)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
-- [Tor Project](https://www.torproject.org/about/jobs.html)
+- [Tor Project](https://www.torproject.org/about/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
 - [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
   ([Twitter feed](https://twitter.com/wikimediaatwork))
