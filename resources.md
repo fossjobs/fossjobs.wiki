@@ -78,7 +78,6 @@ These organisations work primarily with free software, and often hire people.
 - [Amarula Solutions](https://www.amarulasolutions.com/job-opportunities/)
 - [Baylibre](https://baylibre.com/careers/)
 - [Bootlin](https://bootlin.com/company/careers/)
-- [Boundless Geo](https://boundlessgeo.com/work-for-boundless/)
 - [Canonical](https://www.canonical.com/careers/all-vacancies)
 - [Catalyst](https://www.catalyst.net.nz/jobs)
 - [Chef](https://www.chef.io/careers/)
