@@ -46,12 +46,15 @@ Generic free software jobs:
 - [jobs.freenode.net](https://jobs.freenode.net/)
 - [FSF: Free software jobs](https://www.fsf.org/resources/jobs/)
   ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
+- [Python Job Board](https://www.python.org/jobs/)
 - [@JobsOpenSource](https://twitter.com/jobsopensource)
 - [Open Source Design jobs](https://opensourcedesign.net/jobs/)
 - ["Open Source" at StackOverflow Jobs](https://stackoverflow.com/jobs?q=%22open+source%22)
   ([RSS feed](https://stackoverflow.com/jobs/feed?q=%22open+source%22))
 - ["Open Source" at GitHub Jobs](https://jobs.github.com/positions?description=%22open+source%22)
   ([Atom feed](https://jobs.github.com/positions.atom?description=%22open+source%22))
+- ["Open Source" at NODESK Jobs](https://nodesk.co/remote-jobs/open-source/)
+- ["Open Source" FlexJobs](https://www.flexjobs.com/jobs/telecommuting-open-source-jobs) (paid subscription required)
 
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
@@ -89,13 +92,17 @@ These organisations work primarily with free software, and often hire people.
 - [Endless OS](https://jobs.lever.co/endless)
 - [Endocode](https://endocode.com/jobs/)
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
+- [Gradle](https://gradle.com/careers/)
 - [Igalia](https://www.igalia.com/nc/about-us/)
+- [Instaclustr](https://www.instaclustr.com/company/careers/)
 - [Linaro](https://www.linaro.org/about/join-us/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linutronix](https://linutronix.de/jobs/jobs.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
+- [Mattermost](https://mattermost.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
+- [OpenCraft](https://opencraft.com/)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
@@ -119,6 +126,7 @@ These organisations fund larger projects or list organisations who do.
 - [Open Technology Fund](https://www.opentech.fund/)
 - [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
+- [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 
 ## Bounties
 
