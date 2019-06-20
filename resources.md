@@ -25,6 +25,7 @@ These resources relate to internships.
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/about-us/coding-experience)
+- [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
