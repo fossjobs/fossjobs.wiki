@@ -70,6 +70,7 @@ Generic job aggregators filter
 
 These organisations connect individuals with potential employers or customers.
 
+- [Blender Market](https://blendermarket.com/)
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [Linux Lancers](http://linux-lancers.com/)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
@@ -81,6 +82,7 @@ These organisations work primarily with free software, and often hire people.
 
 - [Amarula Solutions](https://www.amarulasolutions.com/job-opportunities/)
 - [Baylibre](https://baylibre.com/careers/)
+- [Blender](https://www.blender.org/jobs/)
 - [Bootlin](https://bootlin.com/company/careers/)
 - [Canonical](https://www.canonical.com/careers/all-vacancies)
 - [Catalyst](https://www.catalyst.net.nz/jobs)
