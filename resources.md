@@ -130,6 +130,7 @@ These organisations fund larger projects or list organisations who do.
 - [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
+- [Linux Australia](https://linux.org.au/projects/grants)
 
 ## Bounties
 
