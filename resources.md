@@ -81,6 +81,7 @@ These organisations connect individuals with potential employers or customers.
 These organisations work primarily with free software, and often hire people.
 
 - [Amarula Solutions](https://www.amarulasolutions.com/job-opportunities/)
+- [Aleph Objects](https://www.alephobjects.com/jobs.html)
 - [Baylibre](https://baylibre.com/careers/)
 - [Blender](https://www.blender.org/jobs/)
 - [Bootlin](https://bootlin.com/company/careers/)
