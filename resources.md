@@ -89,6 +89,7 @@ These organisations work primarily with free software, and often hire people.
 - [Catalyst](https://www.catalyst.net.nz/jobs)
 - [Chef](https://www.chef.io/careers/)
 - [Codethink](https://www.codethink.co.uk/join-us.html)
+- [CodeWeavers](https://www.codeweavers.com/about/jobs)
 - [Collabora](https://www.collabora.com/careers.html)
 - [Credativ](https://www.credativ.com/about/careers)
 - [Digium](https://www.digium.com/company/careers)
