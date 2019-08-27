@@ -100,7 +100,7 @@ These organisations work primarily with free software, and often hire people.
 - [Gradle](https://gradle.com/careers/)
 - [Igalia](https://www.igalia.com/nc/about-us/)
 - [Instaclustr](https://www.instaclustr.com/company/careers/)
-- [Kinvolk](https://kinvolk.io/careers)
+- [Kinvolk](https://kinvolk.io/careers/)
 - [Linaro](https://www.linaro.org/about/join-us/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linutronix](https://linutronix.de/jobs/jobs.php)
