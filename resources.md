@@ -91,6 +91,7 @@ These organisations work primarily with free software, and often hire people.
 - [Codethink](https://www.codethink.co.uk/join-us.html)
 - [CodeWeavers](https://www.codeweavers.com/about/jobs)
 - [Collabora](https://www.collabora.com/careers.html)
+- [Creative Commons](https://creativecommons.org/about/team/opportunities/)
 - [Credativ](https://www.credativ.com/about/careers)
 - [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
