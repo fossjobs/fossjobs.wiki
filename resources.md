@@ -38,6 +38,10 @@ These organisations have unpaid mentoring programs:
 - [Fedora](https://fedoraproject.org/wiki/Mentors)
 - [Gentoo](https://wiki.gentoo.org/wiki/Project:Mentors)
 
+These resources list more paid and unpaid internships:
+
+- [SOC-Programs](https://github.com/tapaswenipathak/Open-Source-Programs)
+
 ## Job aggregators
 
 These resources aggregate jobs from various sources and present them to the public.
