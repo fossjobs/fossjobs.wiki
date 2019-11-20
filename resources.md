@@ -77,6 +77,7 @@ These organisations connect individuals with potential employers or customers.
 - [Blender Market](https://blendermarket.com/)
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [Linux Lancers](http://linux-lancers.com/)
+- [Linux Vendor Firmware Service](https://www.fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Samba support](https://www.samba.org/samba/support/)
 
