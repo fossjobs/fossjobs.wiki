@@ -24,7 +24,7 @@ These resources relate to internships.
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
-- [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/about-us/coding-experience)
+- [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
 - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
@@ -104,7 +104,7 @@ These organisations work primarily with free software, and often hire people.
 - [Endocode](https://endocode.com/jobs/)
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Gradle](https://gradle.com/careers/)
-- [Igalia](https://www.igalia.com/nc/about-us/)
+- [Igalia](https://www.igalia.com/jobs/)
 - [Instaclustr](https://www.instaclustr.com/company/careers/)
 - [Kinvolk](https://kinvolk.io/careers/)
 - [Linaro](https://www.linaro.org/about/join-us/)
