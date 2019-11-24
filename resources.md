@@ -109,7 +109,7 @@ These organisations work primarily with free software, and often hire people.
 - [Kinvolk](https://kinvolk.io/careers/)
 - [Linaro](https://www.linaro.org/about/join-us/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
-- [Linutronix](https://linutronix.de/jobs/jobs.php)
+- [Linutronix](https://linutronix.de/en/jobs/jobs.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mattermost](https://mattermost.com/careers/)
