@@ -75,6 +75,7 @@ Generic job aggregators filter
 These organisations connect individuals with potential employers or customers.
 
 - [Blender Market](https://blendermarket.com/)
+- [coreboot consultants](https://www.coreboot.org/consulting.html)
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [Linux Lancers](http://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://www.fwupd.org/lvfs/docs/consulting)
@@ -128,8 +129,10 @@ These organisations work primarily with free software, and often hire people.
 
 These organisations work primarily with free hardware, and often hire people.
 
+- [3mdeb](https://3mdeb.com/company/careers/)
 - [lowRISC](https://www.lowrisc.org/jobs/)
 - [Purism](https://puri.sm/jobs/)
+- [Raptor Engineering](https://www.raptorengineering.com/content/base/employment.html)
 - [SiFive](https://www.sifive.com/jobs)
 
 ## Grants
