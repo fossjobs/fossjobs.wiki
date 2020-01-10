@@ -144,6 +144,7 @@ These organisations fund larger projects or list organisations who do.
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 - [Linux Australia](https://linux.org.au/projects/grants)
+- [NLnet](https://nlnet.nl/propose)
 
 ## Bounties
 
