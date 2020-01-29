@@ -99,6 +99,7 @@ These organisations work primarily with free software, and often hire people.
 - [Collabora](https://www.collabora.com/careers.html)
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
 - [Credativ](https://www.credativ.com/about/careers)
+- [Deviceplane](https://deviceplane.com/careers/)
 - [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://jobs.lever.co/endless)
