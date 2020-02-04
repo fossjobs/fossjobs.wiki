@@ -116,6 +116,7 @@ These organisations work primarily with free software, and often hire people.
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mattermost](https://mattermost.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
+- [NV Access](https://www.nvaccess.org/category/careers/)
 - [OpenCraft](https://opencraft.com/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
