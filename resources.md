@@ -126,6 +126,7 @@ These organisations work primarily with free software, and often hire people.
 - [Sentry](https://sentry.io/jobs/)
 - [SUSE](https://jobs.suse.com/search-jobs)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
+- [Tails](https://tails.boum.org/jobs/)
 - [Thunderbird](https://www.thunderbird.net/en-US/careers/)
 - [Tor Project](https://www.torproject.org/about/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
