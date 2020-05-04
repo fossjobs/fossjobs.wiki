@@ -118,6 +118,7 @@ These organisations work primarily with free software, and often hire people.
 - [Mattermost](https://mattermost.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
 - [Nexedi](https://www.nexedi.com/jobs)
+- [Nextcloud](https://nextcloud.com/jobs/)
 - [NV Access](https://www.nvaccess.org/category/careers/)
 - [OpenCraft](https://opencraft.com/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
