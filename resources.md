@@ -165,3 +165,14 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [Status Open Bounty](https://openbounty.status.im/)
 - [Xiph](https://wiki.xiph.org/Bounties)
+
+## Patronage
+
+These resources provide platforms for stable income through recurrent donations.
+
+- [GitHub sponsors](http://github.com/sponsors)
+- [Flattr](https://flattr.com/)
+- [Liberapay](https://liberapay.com/)
+- [Open Collective](https://opencollective.com/)
+- [Snowdrift](https://snowdrift.coop/)
+- [Patreon](https://www.patreon.com/)
