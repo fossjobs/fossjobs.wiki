@@ -152,6 +152,7 @@ These organisations fund larger projects or list organisations who do.
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 - [Linux Australia](https://linux.org.au/projects/grants)
 - [NLnet](https://nlnet.nl/propose)
+- [RIPE NCC](https://www.ripe.net/support/cpf/)
 
 ## Bounties
 
