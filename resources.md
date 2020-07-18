@@ -171,7 +171,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 
 ## Patronage
 
-These resources provide platforms for stable income through recurrent donations.
+These resources provide platforms for stable income through recurrent donations or other payments.
 
 - [GitHub sponsors](http://github.com/sponsors)
 - [Flattr](https://flattr.com/)
@@ -179,3 +179,4 @@ These resources provide platforms for stable income through recurrent donations.
 - [Open Collective](https://opencollective.com/)
 - [Patreon](https://www.patreon.com/)
 - [Snowdrift](https://snowdrift.coop/)
+- [Tidelift](https://tidelift.com/)
