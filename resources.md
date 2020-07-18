@@ -177,5 +177,5 @@ These resources provide platforms for stable income through recurrent donations.
 - [Flattr](https://flattr.com/)
 - [Liberapay](https://liberapay.com/)
 - [Open Collective](https://opencollective.com/)
-- [Snowdrift](https://snowdrift.coop/)
 - [Patreon](https://www.patreon.com/)
+- [Snowdrift](https://snowdrift.coop/)
