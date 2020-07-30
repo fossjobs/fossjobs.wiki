@@ -148,10 +148,13 @@ These organisations fund larger projects or list organisations who do.
 
 - [Open Technology Fund](https://www.opentech.fund/)
 - [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
+- [Chan Zuckerberg Initiative Essential Open Source Software for Science](https://chanzuckerberg.com/eoss/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 - [Linux Australia](https://linux.org.au/projects/grants)
+- [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
 - [NLnet](https://nlnet.nl/propose)
+- [Python Software Foundation Funding Working Group)(https://github.com/psf/project-funding-wg/blob/master/funders.md)
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
 
 ## Bounties
@@ -175,6 +178,7 @@ These resources provide platforms for stable income through recurrent donations 
 
 - [GitHub sponsors](http://github.com/sponsors)
 - [Flattr](https://flattr.com/)
+- [Flossbank](https://flossbank.com/)
 - [Liberapay](https://liberapay.com/)
 - [Open Collective](https://opencollective.com/)
 - [Patreon](https://www.patreon.com/)
