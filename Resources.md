@@ -123,6 +123,7 @@ These organisations work primarily with free software, and often hire people.
 - [OpenCraft](https://opencraft.com/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
+- [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
 - [SUSE](https://jobs.suse.com/search-jobs)
