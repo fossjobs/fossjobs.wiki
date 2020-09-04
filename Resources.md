@@ -154,7 +154,7 @@ These organisations fund larger projects or list organisations who do.
 - [Linux Australia](https://linux.org.au/projects/grants)
 - [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
 - [NLnet](https://nlnet.nl/propose)
-- [Python Software Foundation Funding Working Group)(https://github.com/psf/project-funding-wg/blob/master/funders.md)
+- [Python Software Foundation Funding Working Group](https://github.com/psf/project-funding-wg/blob/master/funders.md)
 - [QGIS](https://blog.qgis.org/category/qgis-grant-programme/)
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
 
