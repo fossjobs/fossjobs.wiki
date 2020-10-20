@@ -155,6 +155,7 @@ These organisations fund larger projects or list organisations who do.
 - [Chan Zuckerberg Initiative Essential Open Source Software for Science](https://chanzuckerberg.com/eoss/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
+- [FreeBSD Foundation](https://freebsdfoundation.org/get-involved/project-proposal-overview/)
 - [Linux Australia](https://linux.org.au/projects/grants)
 - [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
 - [NLnet](https://nlnet.nl/propose)
