@@ -80,6 +80,7 @@ These organisations connect individuals with potential employers or customers.
 - [Linux Lancers](http://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://www.fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
+- [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
 - [Samba support](https://www.samba.org/samba/support/)
 
 ## Employment
