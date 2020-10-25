@@ -80,6 +80,7 @@ These organisations connect individuals with potential employers or customers.
 - [Linux Lancers](http://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://www.fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
+- [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
 - [Samba support](https://www.samba.org/samba/support/)
 
@@ -118,6 +119,7 @@ These organisations work primarily with free software, and often hire people.
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mattermost](https://mattermost.com/careers/)
+- [Moodle HQ](https://moodle.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
 - [Nexedi](https://www.nexedi.com/jobs)
 - [Nextcloud](https://nextcloud.com/jobs/)
