@@ -176,7 +176,6 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Gitcoin](https://gitcoin.co/)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [IssueHunt](https://issuehunt.io/)
-- [Status Open Bounty](https://openbounty.status.im/)
 - [Xiph](https://wiki.xiph.org/Bounties)
 
 ## Patronage
