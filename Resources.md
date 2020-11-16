@@ -88,9 +88,8 @@ These organisations connect individuals with potential employers or customers.
 
 These organisations work primarily with free software, and often hire people.
 
-- [Amarula Solutions](https://www.amarulasolutions.com/job-opportunities/)
+- [Amarula Solutions](https://www.amarulasolutions.com/jobs/)
 - [Amazon](https://www.amazon.jobs/en/search?base_query=%22open+source%22)
-- [Aleph Objects](https://www.alephobjects.com/jobs.html)
 - [Baylibre](https://baylibre.com/careers/)
 - [Blender](https://www.blender.org/jobs/)
 - [Bootlin](https://bootlin.com/company/careers/)
@@ -102,10 +101,9 @@ These organisations work primarily with free software, and often hire people.
 - [Collabora](https://www.collabora.com/careers.html)
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
 - [Credativ](https://www.credativ.com/about/careers)
-- [Deviceplane](https://deviceplane.com/careers/)
 - [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
-- [Endless OS](https://jobs.lever.co/endless)
+- [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Gradle](https://gradle.com/careers/)
@@ -117,6 +115,7 @@ These organisations work primarily with free software, and often hire people.
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linutronix](https://linutronix.de/en/jobs/jobs.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
+- [LulzBot](https://www.lulzbot.com/jobs)
 - [MapBox](https://www.mapbox.com/careers/)
 - [Mattermost](https://mattermost.com/careers/)
 - [Moodle HQ](https://moodle.com/careers/)
@@ -130,7 +129,7 @@ These organisations work primarily with free software, and often hire people.
 - [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
-- [SUSE](https://jobs.suse.com/search-jobs)
+- [SUSE](https://www.suse.com/company/careers/) https://jobs.suse.com/us/en/search-results
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tails](https://tails.boum.org/jobs/)
 - [Thunderbird](https://www.thunderbird.net/en-US/careers/)
@@ -160,7 +159,7 @@ These organisations fund larger projects or list organisations who do.
 - [FreeBSD Foundation](https://freebsdfoundation.org/get-involved/project-proposal-overview/)
 - [Linux Australia](https://linux.org.au/projects/grants)
 - [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
-- [NLnet](https://nlnet.nl/propose)
+- [NLnet](https://nlnet.nl/propose/)
 - [Python Software Foundation Funding Working Group](https://github.com/psf/project-funding-wg/blob/master/funders.md)
 - [QGIS](https://blog.qgis.org/category/qgis-grant-programme/)
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
