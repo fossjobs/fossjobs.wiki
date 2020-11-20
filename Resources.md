@@ -20,7 +20,6 @@ These resources relate to internships.
 - [FSF: Internships](https://www.fsf.org/volunteer/internships) (not paid by FSF but potential funding from other sources)
 - [FSFE: Internships](https://fsfe.org/contribute/internship)
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
-- [Google: Code-In](https://codein.withgoogle.com/)
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
