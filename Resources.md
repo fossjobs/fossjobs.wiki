@@ -128,7 +128,7 @@ These organisations work primarily with free software, and often hire people.
 - [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/categories/technology)
 - [Sentry](https://sentry.io/jobs/)
-- [SUSE](https://www.suse.com/company/careers/) https://jobs.suse.com/us/en/search-results
+- [SUSE](https://www.suse.com/company/careers/)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tails](https://tails.boum.org/jobs/)
 - [Thunderbird](https://www.thunderbird.net/en-US/careers/)
