@@ -81,6 +81,7 @@ These organisations connect individuals with potential employers or customers.
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
+- [PostgreSQL Professional Services](https://www.postgresql.org/support/professional_support/)
 - [Samba support](https://www.samba.org/samba/support/)
 
 ## Employment
