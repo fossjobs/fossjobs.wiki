@@ -71,6 +71,13 @@ Generic job aggregators filter
 
 ## Freelancing
 
+When (re-)negotiating employment contracts with employers or customers,
+please consider the advise from [ContractPatch][] to include some clauses;
+retaining copyright ownership of FOSS code,
+allocating some work time towards FOSS projects,
+ensuring ethical behaviour by employers,
+and more.
+
 These organisations connect individuals with potential employers or customers.
 
 - [Blender Market](https://blendermarket.com/)
@@ -85,6 +92,13 @@ These organisations connect individuals with potential employers or customers.
 - [Samba support](https://www.samba.org/samba/support/)
 
 ## Employment
+
+When (re-)negotiating employment contracts with employers or customers,
+please consider the advise from [ContractPatch][] to include some clauses;
+retaining copyright ownership of FOSS code,
+allocating some work time towards FOSS projects,
+ensuring ethical behaviour by employers,
+and more.
 
 These organisations work primarily with free software, and often hire people.
 
@@ -190,3 +204,5 @@ These resources provide platforms for stable income through recurrent donations 
 - [Patreon](https://www.patreon.com/)
 - [Snowdrift](https://snowdrift.coop/)
 - [Tidelift](https://tidelift.com/)
+
+[ContractPatch]: https://sfconservancy.org/contractpatch/
