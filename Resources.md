@@ -59,6 +59,7 @@ Generic free software jobs:
   ([Atom feed](https://jobs.github.com/positions.atom?description=%22open+source%22))
 - ["Open Source" at NODESK Jobs](https://nodesk.co/remote-jobs/open-source/)
 - ["Open Source" FlexJobs](https://www.flexjobs.com/jobs/telecommuting-open-source-jobs) (paid subscription required)
+- The monthly "Who's hiring" Threads on [Hacker News](https://news.ycombinator.com/) sometimes contain Open Source project jobs
 
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
