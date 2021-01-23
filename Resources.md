@@ -192,6 +192,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Gitcoin](https://gitcoin.co/)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [IssueHunt](https://issuehunt.io/)
+- [Rysolv](https://rysolv.com/)
 - [Xiph](https://wiki.xiph.org/Bounties)
 
 ## Patronage
