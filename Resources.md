@@ -24,7 +24,8 @@ These resources relate to internships.
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
-- [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
+- [Linux Foundation: LFX Mentorship](https://lfx.dev/tools/mentorship)
+  - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
@@ -203,6 +204,7 @@ These resources provide platforms for stable income through recurrent donations 
 - [GitHub sponsors](http://github.com/sponsors)
 - [Flattr](https://flattr.com/)
 - [Flossbank](https://flossbank.com/)
+- [Linux Foundation: LFX Crowdfunding](https://lfx.dev/tools/crowdfunding)
 - [Liberapay](https://liberapay.com/)
 - [Open Collective](https://opencollective.com/)
 - [Patreon](https://www.patreon.com/)
