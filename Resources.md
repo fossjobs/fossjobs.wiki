@@ -26,6 +26,7 @@ These resources relate to internships.
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
 - [Linux Foundation: LFX Mentorship](https://lfx.dev/tools/mentorship)
   - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
+  - [RISC-V Mentorship Program (RVMP)](https://riscv.org/community/risc-v-mentorship-program/)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
@@ -62,6 +63,7 @@ Generic free software jobs:
 - ["Open Source" FlexJobs](https://www.flexjobs.com/jobs/telecommuting-open-source-jobs) (paid subscription required)
 - The monthly "Who's hiring" Threads on [Hacker News](https://news.ycombinator.com/) sometimes contain Open Source project jobs
 - [Internet Freedom Festival Job Board](https://internetfreedomfestival.org/job-board/)
+- [RISC-V Careers](https://riscv.org/careers/)
 
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
