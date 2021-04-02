@@ -24,7 +24,7 @@ These resources relate to internships.
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
-- [Linux Foundation: LFX Mentorship](https://lfx.dev/tools/mentorship)
+- [Linux Foundation: LFX Mentorship](https://lfx.linuxfoundation.org/tools/mentorship)
   - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
   - [RISC-V Mentorship Program (RVMP)](https://riscv.org/community/risc-v-mentorship-program/)
 - [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program "Open Mainframe Project")
