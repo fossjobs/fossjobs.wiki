@@ -16,9 +16,9 @@ They are similar to this page, but more detailed and comprehensive.
 
 These resources relate to internships.
 
-- [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space)
-- [FSF: Internships](https://www.fsf.org/volunteer/internships) (not paid by FSF but potential funding from other sources)
-- [FSFE: Internships](https://fsfe.org/contribute/internship)
+- [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space "European Space Agency")
+- [FSF: Internships](https://www.fsf.org/volunteer/internships "Free Software Foundation") (not paid by FSF but potential funding from other sources)
+- [FSFE: Internships](https://fsfe.org/contribute/internship "Free Software Foundation Europe")
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
@@ -27,7 +27,7 @@ These resources relate to internships.
 - [Linux Foundation: LFX Mentorship](https://lfx.dev/tools/mentorship)
   - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
   - [RISC-V Mentorship Program (RVMP)](https://riscv.org/community/risc-v-mentorship-program/)
-- [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program)
+- [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program "Open Mainframe Project")
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
