@@ -95,6 +95,7 @@ These organisations connect individuals with potential employers or customers.
 - [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
 - [PostgreSQL Professional Services](https://www.postgresql.org/support/professional_support/)
+- [PowerDNS Certified Consultants](https://www.powerdns.com/certified-consultants.html)
 - [Samba support](https://www.samba.org/samba/support/)
 
 ## Employment
