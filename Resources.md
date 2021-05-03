@@ -63,7 +63,7 @@ Generic free software jobs:
 - ["Open Source" at NODESK Jobs](https://nodesk.co/remote-jobs/open-source/)
 - ["Open Source" FlexJobs](https://www.flexjobs.com/jobs/telecommuting-open-source-jobs) (paid subscription required)
 - The monthly "Who's hiring" Threads on [Hacker News](https://news.ycombinator.com/) sometimes contain Open Source project jobs
-- [Internet Freedom Festival Job Board](https://internetfreedomfestival.org/job-board/)
+- [Digital Rights Job Board](https://www.digitalrights.community/job-board)
 - [RISC-V Careers](https://riscv.org/careers/)
 
 Linux-specific:
