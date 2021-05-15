@@ -153,7 +153,7 @@ These organisations work primarily with free software, and often hire people.
 - [SUSE](https://www.suse.com/company/careers/)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tails](https://tails.boum.org/jobs/)
-- [Thunderbird](https://www.thunderbird.net/en-US/careers/)
+- [Thunderbird](https://www.thunderbird.net/careers/)
 - [Tor Project](https://www.torproject.org/about/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
 - [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
