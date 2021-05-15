@@ -170,6 +170,7 @@ These organisations work primarily with free hardware, and often hire people.
 These organisations fund larger projects or list organisations who do.
 
 - [Amateur Radio Digital Communications](https://www.ampr.org/giving/)
+- [Epic MegaGrants](https://www.unrealengine.com/megagrants)
 - [Open Technology Fund](https://www.opentech.fund/)
 - [Renewable Freedom](https://renewablefreedom.org/grants/funding-sources/)
 - [Chan Zuckerberg Initiative Essential Open Source Software for Science](https://chanzuckerberg.com/eoss/)
