@@ -122,7 +122,6 @@ These organisations work primarily with free software, and often hire people.
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
 - [Credativ](https://www.credativ.com/career/)
 - [Digium](https://www.digium.com/company/careers)
-- [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
