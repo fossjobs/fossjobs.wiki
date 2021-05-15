@@ -9,26 +9,26 @@ They are similar to this page, but more detailed and comprehensive.
   A handy guide to financial support for open source
 - [ralphtheninja/open-funding](https://github.com/ralphtheninja/open-funding):
   A guide for researching ways of funding open source projects
-- [pybee/paying-the-piper](https://github.com/pybee/paying-the-piper):
+- [beeware/paying-the-piper](https://github.com/beeware/paying-the-piper):
   A project for discussing ways to fund open source development
 
 ## Internships
 
 These resources relate to internships.
 
-- [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Our_Activities/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space "European Space Agency")
+- [ESA: Summer of Code in Space (SOCIS)](https://www.esa.int/Enabling_Support/Space_Engineering_Technology/SOCIS_The_ESA_Summer_of_Code_in_Space "European Space Agency")
 - [FSF: Internships](https://www.fsf.org/volunteer/internships "Free Software Foundation") (not paid by FSF but potential funding from other sources)
 - [FSFE: Internships](https://fsfe.org/contribute/internship "Free Software Foundation Europe")
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
 - [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
-- [GirlScript: Summer of Code (GSSoC)](https://www.gssoc.tech/)
+- [GirlScript: Summer of Code (GSSoC)](https://gssoc.girlscript.tech/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
 - [ISCAS: Open Source Promotion Plan (OSPP)](https://summer.iscas.ac.cn/help/en/ "Institute of Software Chinese Academy of Sciences")
 - [Linux Foundation: LFX Mentorship](https://lfx.linuxfoundation.org/tools/mentorship)
   - [Linux Foundation: Linux Kernel Mentorship Program (LKMP)](https://wiki.linuxfoundation.org/lkmp)
   - [RISC-V Mentorship Program (RVMP)](https://riscv.org/community/risc-v-mentorship-program/)
-- [OMP: Internships](https://www.openmainframeproject.org/projects/internship-program "Open Mainframe Project")
+- [OMP: Internships](https://www.openmainframeproject.org/projects/mentorship-program "Open Mainframe Project")
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
@@ -69,8 +69,8 @@ Generic free software jobs:
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
 - [HotLinuxJobs](https://www.hotlinuxjobs.com/)
-- [Linux Australia: Job Postings](https://www.linux.org.au/jobs)
-  ([RSS feed](https://linux.org.au/jobs/feed))
+- [Linux Australia: Job Postings](https://linux.org.au/jobs/)
+  ([RSS feed](https://linux.org.au/feed/?post_type=job))
 - [LinuxJobs.fr](https://www.linuxjobs.fr/)
 
 Generic job aggregators filter
@@ -90,7 +90,7 @@ These organisations connect individuals with potential employers or customers.
 - [coreboot consultants](https://www.coreboot.org/consulting.html)
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [Linux Lancers](http://linux-lancers.com/)
-- [Linux Vendor Firmware Service](https://www.fwupd.org/lvfs/docs/consulting)
+- [Linux Vendor Firmware Service](https://fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
@@ -114,14 +114,14 @@ These organisations work primarily with free software, and often hire people.
 - [Baylibre](https://baylibre.com/careers/)
 - [Blender](https://www.blender.org/jobs/)
 - [Bootlin](https://bootlin.com/company/careers/)
-- [Canonical](https://www.canonical.com/careers/all-vacancies)
-- [Catalyst](https://www.catalyst.net.nz/jobs)
-- [Chef](https://www.chef.io/careers/)
+- [Canonical](https://canonical.com/careers/all)
+- [Catalyst](https://www.catalyst.net.nz/careers)
+- [Chef](https://www.chef.io/careers)
 - [Codethink](https://www.codethink.co.uk/join-us.html)
 - [CodeWeavers](https://www.codeweavers.com/about/jobs)
 - [Collabora](https://www.collabora.com/careers.html)
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
-- [Credativ](https://www.credativ.com/about/careers)
+- [Credativ](https://www.credativ.com/career/)
 - [Digium](https://www.digium.com/company/careers)
 - [Elastic](https://www.elastic.co/about/careers)
 - [Endless OS](https://endlessos.com/careers/)
@@ -129,10 +129,10 @@ These organisations work primarily with free software, and often hire people.
 - [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Gradle](https://gradle.com/careers/)
 - [Igalia](https://www.igalia.com/jobs/)
-- [Instaclustr](https://www.instaclustr.com/company/careers/)
+- [Instaclustr](https://www.instaclustr.com/careers/)
 - [Internet Systems Consortium (ISC)](https://www.isc.org/careers/)
 - [Kinvolk](https://kinvolk.io/careers/)
-- [Linaro](https://www.linaro.org/about/join-us/)
+- [Linaro](https://www.linaro.org/careers/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
 - [Linutronix](https://linutronix.de/en/jobs/jobs.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
@@ -148,21 +148,21 @@ These organisations work primarily with free software, and often hire people.
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
 - [Qt Company](https://www.qt.io/careers)
-- [RedHat](https://www.redhat.com/en/jobs/categories/technology)
-- [Sentry](https://sentry.io/jobs/)
-- [SUSE](https://www.suse.com/company/careers/)
+- [RedHat](https://www.redhat.com/en/jobs/departments)
+- [Sentry](https://sentry.io/careers/)
+- [SUSE](https://jobs.suse.com/)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
 - [Tails](https://tails.boum.org/jobs/)
 - [Thunderbird](https://www.thunderbird.net/careers/)
 - [Tor Project](https://www.torproject.org/about/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
-- [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Work_with_us)
+- [Wikimedia Foundation](https://wikimediafoundation.org/about/jobs/)
   ([Twitter feed](https://twitter.com/wikimediaatwork))
 
 These organisations work primarily with free hardware, and often hire people.
 
-- [3mdeb](https://3mdeb.com/company/careers/)
-- [lowRISC](https://www.lowrisc.org/jobs/)
+- [3mdeb](https://3mdeb.com/careers/)
+- [lowRISC](https://lowrisc.org/jobs/)
 - [Purism](https://puri.sm/jobs/)
 - [Raptor Engineering](https://www.raptorengineering.com/content/base/employment.html)
 - [SiFive](https://www.sifive.com/jobs)
@@ -173,12 +173,12 @@ These organisations fund larger projects or list organisations who do.
 
 - [Amateur Radio Digital Communications](https://www.ampr.org/giving/)
 - [Open Technology Fund](https://www.opentech.fund/)
-- [Renewable Freedom](https://renewablefreedom.org/grants/alternative-funding-sources/)
+- [Renewable Freedom](https://renewablefreedom.org/grants/funding-sources/)
 - [Chan Zuckerberg Initiative Essential Open Source Software for Science](https://chanzuckerberg.com/eoss/)
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 - [FreeBSD Foundation](https://freebsdfoundation.org/get-involved/project-proposal-overview/)
-- [Linux Australia](https://linux.org.au/projects/grants)
+- [Linux Australia](https://linux.org.au/grants-program/)
 - [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
 - [NLnet](https://nlnet.nl/propose/)
 - [Python Software Foundation Funding Working Group](https://github.com/psf/project-funding-wg/blob/master/funders.md)
@@ -208,7 +208,7 @@ These resources provide platforms for stable income through recurrent donations 
 - [GitHub sponsors](http://github.com/sponsors)
 - [Flattr](https://flattr.com/)
 - [Flossbank](https://flossbank.com/)
-- [Linux Foundation: LFX Crowdfunding](https://lfx.dev/tools/crowdfunding)
+- [Linux Foundation: LFX Crowdfunding](https://lfx.linuxfoundation.org/tools/crowdfunding)
 - [Liberapay](https://liberapay.com/)
 - [Open Collective](https://opencollective.com/)
 - [Patreon](https://www.patreon.com/)
