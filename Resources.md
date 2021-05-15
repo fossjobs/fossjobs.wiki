@@ -124,7 +124,6 @@ These organisations work primarily with free software, and often hire people.
 - [Digium](https://www.digium.com/company/careers)
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
-- [GNOME Foundation](https://www.gnome.org/foundation/careers/)
 - [Gradle](https://gradle.com/careers/)
 - [Igalia](https://www.igalia.com/jobs/)
 - [Instaclustr](https://www.instaclustr.com/careers/)
