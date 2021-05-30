@@ -125,6 +125,7 @@ These organisations work primarily with free software, and often hire people.
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
 - [Gradle](https://gradle.com/careers/)
+- [Guardian Project](https://guardianproject.info/contact/join/)
 - [Igalia](https://www.igalia.com/jobs/)
 - [Instaclustr](https://www.instaclustr.com/careers/)
 - [Internet Systems Consortium (ISC)](https://www.isc.org/careers/)
