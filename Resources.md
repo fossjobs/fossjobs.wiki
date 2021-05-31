@@ -123,6 +123,7 @@ These organisations work primarily with free software, and often hire people.
 - [Collabora](https://www.collabora.com/careers.html)
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
 - [Credativ](https://www.credativ.com/career/)
+- [CZ.NIC](https://www.nic.cz/page/321/career-in-cznic/)
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
 - [Gradle](https://gradle.com/careers/)
