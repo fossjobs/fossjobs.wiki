@@ -126,6 +126,7 @@ These organisations work primarily with free software, and often hire people.
 - [CZ.NIC](https://www.nic.cz/page/321/career-in-cznic/)
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
+- [Foundation for Public Code](https://publiccode.net/careers/)
 - [Gradle](https://gradle.com/careers/)
 - [Guardian Project](https://guardianproject.info/contact/join/)
 - [Igalia](https://www.igalia.com/jobs/)
