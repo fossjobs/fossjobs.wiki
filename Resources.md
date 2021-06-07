@@ -146,6 +146,7 @@ These organisations work primarily with free software, and often hire people.
 - [Nexedi](https://www.nexedi.com/jobs)
 - [Nextcloud](https://nextcloud.com/jobs/)
 - [NV Access](https://www.nvaccess.org/category/careers/)
+- [Open Collective](https://opencollective.com/hiring)
 - [OpenCraft](https://opencraft.com/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
