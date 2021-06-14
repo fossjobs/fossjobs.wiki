@@ -49,7 +49,6 @@ These resources aggregate jobs from various sources and present them to the publ
 
 Generic free software jobs:
 - [FOSSJobs](https://www.fossjobs.net/) (this project!)
-- [jobs.freenode.net](https://jobs.freenode.net/)
 - [FSF: Free software jobs](https://www.fsf.org/resources/jobs/)
   ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
 - [Python Job Board](https://www.python.org/jobs/)
