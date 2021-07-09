@@ -189,6 +189,7 @@ These organisations fund larger projects or list organisations who do.
 - [Python Software Foundation Funding Working Group](https://github.com/psf/project-funding-wg/blob/master/funders.md)
 - [QGIS](https://blog.qgis.org/category/qgis-grant-programme/)
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
+- [Ruby Together](https://rubytogether.org/)
 - [Wikimedia](https://meta.wikimedia.org/wiki/Grants:Project)
 
 ## Bounties
