@@ -33,7 +33,7 @@ These resources relate to internships.
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 
-These organisations have unpaid mentoring programs:
+These organizations have unpaid mentoring programs:
 
 - [KDE](https://community.kde.org/Mentoring)
 - [Debian](https://wiki.debian.org/Mentoring)
@@ -79,10 +79,10 @@ When (re-)negotiating employment contracts with employers or customers,
 please consider the advise from [ContractPatch][] to include some clauses;
 retaining copyright ownership of FOSS code,
 allocating some work time towards FOSS projects,
-ensuring ethical behaviour by employers,
+ensuring ethical behavior by employers,
 and more.
 
-These organisations connect individuals with potential employers or customers.
+These organizations connect individuals with potential employers or customers.
 
 - [Blender Market](https://blendermarket.com/)
 - [coreboot consultants](https://www.coreboot.org/consulting.html)
@@ -103,10 +103,10 @@ When (re-)negotiating employment contracts with employers or customers,
 please consider the advise from [ContractPatch][] to include some clauses;
 retaining copyright ownership of FOSS code,
 allocating some work time towards FOSS projects,
-ensuring ethical behaviour by employers,
+ensuring ethical behavior by employers,
 and more.
 
-These organisations work primarily with free software, and often hire people.
+These organizations work primarily with free software, and often hire people.
 
 - [Amarula Solutions](https://www.amarulasolutions.com/jobs/)
 - [Amazon](https://www.amazon.jobs/en/search?base_query=%22open+source%22)
@@ -163,10 +163,11 @@ These organisations work primarily with free software, and often hire people.
 - [Thunderbird](https://www.thunderbird.net/careers/)
 - [Tor Project](https://www.torproject.org/about/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
+- [Wire](https://wire.com/en/jobs)
 - [Wikimedia Foundation](https://wikimediafoundation.org/about/jobs/)
   ([Twitter feed](https://twitter.com/wikimediaatwork))
 
-These organisations work primarily with free hardware, and often hire people.
+These organizations work primarily with free hardware, and often hire people.
 
 - [3mdeb](https://3mdeb.com/careers/)
 - [lowRISC](https://lowrisc.org/jobs/)
