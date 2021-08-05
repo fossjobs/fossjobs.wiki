@@ -51,17 +51,21 @@ Generic free software jobs:
 - [FOSSJobs](https://www.fossjobs.net/) (this project!)
 - [FSF: Free software jobs](https://www.fsf.org/resources/jobs/)
   ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
+  (monthly fee to list jobs)
 - [Python Job Board](https://www.python.org/jobs/)
 - [@JobsOpenSource](https://twitter.com/jobsopensource)
 - [Open Source Design jobs](https://opensourcedesign.net/jobs/)
 - ["Open Source" at StackOverflow Jobs](https://stackoverflow.com/jobs?q=%22open+source%22)
   ([RSS feed](https://stackoverflow.com/jobs/feed?q=%22open+source%22))
+  (expensive to list jobs)
 - ["Open Source" at GitHub Jobs](https://jobs.github.com/positions?description=%22open+source%22)
   ([Atom feed](https://jobs.github.com/positions.atom?description=%22open+source%22)),
   will be [sunset](https://github.blog/changelog/2021-04-19-deprecation-notice-github-jobs-site/) on August 19, 2021
 - ["Open Source" at NODESK Jobs](https://nodesk.co/remote-jobs/open-source/)
+  (fee to list jobs)
 - ["Open Source" FlexJobs](https://www.flexjobs.com/jobs/telecommuting-open-source-jobs)
   (paid subscription required to view jobs)
+  (annual fee to list more than a few jobs)
 - The monthly "Who's hiring" Threads on [Hacker News](https://news.ycombinator.com/) sometimes contain Open Source project jobs
 - [Digital Rights Job Board](https://www.digitalrights.community/job-board)
 - [RISC-V Careers](https://riscv.org/careers/)
