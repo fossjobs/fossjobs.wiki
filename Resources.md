@@ -148,6 +148,7 @@ These organisations work primarily with free software, and often hire people.
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [LulzBot](https://www.lulzbot.com/jobs)
 - [MapBox](https://www.mapbox.com/careers/)
+- [Matomo](https://matomo.org/jobs/)
 - [Mattermost](https://mattermost.com/careers/)
 - [Moodle HQ](https://moodle.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
