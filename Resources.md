@@ -213,6 +213,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Gitcoin](https://gitcoin.co/)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [IssueHunt](https://issuehunt.io/)
+- [OBS Studio](https://github.com/obsproject/obs-studio/wiki/OBS-Project-Bounty-Program)
 - [Rysolv](https://rysolv.com/)
 - [Xiph](https://wiki.xiph.org/Bounties)
 
