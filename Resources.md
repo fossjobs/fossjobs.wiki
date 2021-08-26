@@ -216,6 +216,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [IssueHunt](https://issuehunt.io/)
 - [OBS Studio](https://github.com/obsproject/obs-studio/wiki/OBS-Project-Bounty-Program)
 - [Rysolv](https://rysolv.com/)
+* [SerenityOS](https://serenityos.org/bounty/)
 - [Xiph](https://wiki.xiph.org/Bounties)
 
 ## Patronage
