@@ -21,7 +21,7 @@ These resources relate to internships.
 - [FSFE: Internships](https://fsfe.org/contribute/internship "Free Software Foundation Europe")
 - [GNOME: Internships](https://wiki.gnome.org/Internships)
 - [Google: Summer of Code (GSoC)](https://summerofcode.withgoogle.com/)
-- [Google: Summer of Docs (GSoD)](https://developers.google.com/season-of-docs/)
+- [Google: Season of Docs (GSoD)](https://developers.google.com/season-of-docs/)
 - [GirlScript: Summer of Code (GSSoC)](https://gssoc.girlscript.tech/)
 - [Igalia: Coding Experience Program (CEP)](https://www.igalia.com/coding-experience/)
 - [ISCAS: Open Source Promotion Plan (OSPP)](https://summer.iscas.ac.cn/help/en/ "Institute of Software Chinese Academy of Sciences")
