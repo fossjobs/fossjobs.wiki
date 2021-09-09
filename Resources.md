@@ -90,7 +90,7 @@ These organisations connect individuals with potential employers or customers.
 - [Blender Market](https://blendermarket.com/)
 - [coreboot consultants](https://www.coreboot.org/consulting.html)
 - [Debian consultants](https://www.debian.org/consultants/info)
-- [Linux Lancers](http://linux-lancers.com/)
+- [Linux Lancers](https://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Mailman services](https://wiki.list.org/DOC/Do%20you%20offer%20Mailman%20hosting%2C%20consulting%2C%20or%20contractor%20services%3F)
@@ -220,7 +220,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 
 These resources provide platforms for stable income through recurrent donations or other payments.
 
-- [GitHub sponsors](http://github.com/sponsors)
+- [GitHub sponsors](https://github.com/sponsors)
 - [Flattr](https://flattr.com/)
 - [Flossbank](https://flossbank.com/)
 - [Linux Foundation: LFX Crowdfunding](https://lfx.linuxfoundation.org/tools/crowdfunding)
