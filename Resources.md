@@ -159,6 +159,7 @@ These organisations work primarily with free software, and often hire people.
 - [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/departments)
 - [Sangoma](https://www.sangoma.com/about-us/careers/)
+- [Software Heritage](https://www.softwareheritage.org/jobs/)
 - [Sentry](https://sentry.io/careers/)
 - [SUSE](https://jobs.suse.com/)
 - [Sysmocom](https://www.sysmocom.de/jobs/)
