@@ -192,6 +192,7 @@ These organisations fund larger projects or list organisations who do.
 - [Clojurists Together](https://www.clojuriststogether.org/)
 - [Comcast Innovation Fund](https://innovationfund.comcast.com/)
 - [FreeBSD Foundation](https://freebsdfoundation.org/get-involved/project-proposal-overview/)
+- [Libre Endowment Fund](https://www.fdl-lef.org/process/)
 - [Linux Australia](https://linux.org.au/grants-program/)
 - [Mozilla Open Source Support Awards](https://www.mozilla.org/moss/)
 - [NLnet](https://nlnet.nl/propose/)
