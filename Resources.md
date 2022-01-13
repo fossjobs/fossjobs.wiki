@@ -176,6 +176,7 @@ These organisations work primarily with free hardware, and often hire people.
 
 - [3mdeb](https://3mdeb.com/careers/)
 - [lowRISC](https://lowrisc.org/jobs/)
+- [M-Labs](https://m-labs.hk/about-us/jobs/)
 - [Purism](https://puri.sm/jobs/)
 - [Raptor Engineering](https://www.raptorengineering.com/content/base/employment.html)
 - [SiFive](https://www.sifive.com/jobs)
