@@ -215,6 +215,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Ghostscript](https://ghostscript.com/Bug_bounty_program.html)
 - [Gitcoin](https://gitcoin.co/)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
+- [huntr](https://huntr.dev/)
 - [IssueHunt](https://issuehunt.io/)
 - [OBS Studio](https://github.com/obsproject/obs-studio/wiki/OBS-Project-Bounty-Program)
 - [Rysolv](https://rysolv.com/)
