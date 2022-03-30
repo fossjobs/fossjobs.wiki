@@ -41,7 +41,7 @@ These organisations have unpaid mentoring programs:
 
 These resources list more paid and unpaid internships:
 
-- [SOC-Programs](https://github.com/tapaswenipathak/Open-Source-Programs)
+- [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
 ## Job aggregators
 
