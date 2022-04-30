@@ -159,6 +159,7 @@ These organisations work primarily with free software, and often hire people.
 - [Puppet](https://puppet.com/company/careers/jobs)
 - [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/departments)
+- [Rust Foundation](https://foundation.rust-lang.org/careers/)
 - [Sangoma](https://www.sangoma.com/about-us/careers/)
 - [Software Heritage](https://www.softwareheritage.org/jobs/)
 - [Sentry](https://sentry.io/careers/)
