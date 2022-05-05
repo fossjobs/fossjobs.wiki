@@ -55,6 +55,8 @@ Generic free software jobs:
 - [Python Job Board](https://www.python.org/jobs/)
 - [@JobsOpenSource](https://twitter.com/jobsopensource)
 - [Open Source Design jobs](https://opensourcedesign.net/jobs/)
+- [Open Source JobHub](https://opensourcejobhub.com/)
+  (fee to list jobs)
 - ["Open Source" at StackOverflow Jobs](https://stackoverflow.com/jobs?q=%22open+source%22)
   ([RSS feed](https://stackoverflow.com/jobs/feed?q=%22open+source%22))
   (expensive to list jobs)
