@@ -11,6 +11,8 @@ They are similar to this page, but more detailed and comprehensive.
   A guide for researching ways of funding open source projects
 - [beeware/paying-the-piper](https://github.com/beeware/paying-the-piper):
   A project for discussing ways to fund open source development
+- [PayDevs/awesome-oss-monetization](https://github.com/PayDevs/awesome-oss-monetization):
+  list of monetization approaches for FOSS
 
 ## Internships
 
