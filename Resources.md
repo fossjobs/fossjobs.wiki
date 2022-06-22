@@ -225,6 +225,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [OBS Studio](https://github.com/obsproject/obs-studio/wiki/OBS-Project-Bounty-Program)
 - [Rysolv](https://rysolv.com/)
 - [SerenityOS](https://serenityos.org/bounty/)
+- [urllib3](https://urllib3.readthedocs.io/en/latest/contributing.html#getting-paid-for-your-contributions)
 - [Xiph](https://wiki.xiph.org/Bounties)
 
 ## Patronage
