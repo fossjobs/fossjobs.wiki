@@ -14,6 +14,13 @@ They are similar to this page, but more detailed and comprehensive.
 - [PayDevs/awesome-oss-monetization](https://github.com/PayDevs/awesome-oss-monetization):
   list of monetization approaches for FOSS
 
+## Details
+
+These resources provide details of particular areas of open source funding:
+
+- [So you've decided to start a free software consultancy...](https://ariadne.space/2022/08/11/so-youve-decided-to-start-a-free-software-consultancy.../)
+  by [Ariadne Conill](https://ariadne.space/)
+
 ## Internships
 
 These resources relate to internships.
