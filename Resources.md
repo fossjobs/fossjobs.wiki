@@ -125,6 +125,7 @@ These organisations work primarily with free software, and often hire people.
 
 - [Amarula Solutions](https://www.amarulasolutions.com/jobs/)
 - [Amazon](https://www.amazon.jobs/en/search?base_query=%22open+source%22)
+- [asymptotic](https://asymptotic.io/careers/)
 - [Bareos](https://www.bareos.com/company/career/)
 - [Baylibre](https://baylibre.com/careers/)
 - [Bitwarden](https://bitwarden.com/careers/#open-positions)
