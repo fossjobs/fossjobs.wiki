@@ -102,6 +102,7 @@ These organisations connect individuals with potential employers or customers.
 - [Blender Market](https://blendermarket.com/)
 - [coreboot consultants](https://www.coreboot.org/consulting.html)
 - [Debian consultants](https://www.debian.org/consultants/info)
+- [GlusterFS Professional Support](https://www.gluster.org/community/consultants/)
 - [Linux Lancers](https://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
