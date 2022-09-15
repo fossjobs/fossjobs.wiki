@@ -250,6 +250,7 @@ These resources provide platforms for stable income through recurrent donations 
 - [Open Collective](https://opencollective.com/)
 - [Patreon](https://www.patreon.com/)
 - [Snowdrift](https://snowdrift.coop/)
+- [StackAid](https://www.stackaid.us/)
 - [Tidelift](https://tidelift.com/)
 
 [ContractPatch]: https://sfconservancy.org/contractpatch/
