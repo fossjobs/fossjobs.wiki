@@ -170,6 +170,7 @@ These organisations work primarily with free software, and often hire people.
 - [OpenCraft](https://opencraft.com/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
+- [Protocol Labs](https://protocol.ai/join/)
 - [Puppet](https://puppet.com/company/careers/jobs)
 - [Qt Company](https://www.qt.io/careers)
 - [RedHat](https://www.redhat.com/en/jobs/departments)
