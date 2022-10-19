@@ -152,6 +152,7 @@ These organisations work primarily with free software, and often hire people.
 - [Igalia](https://www.igalia.com/jobs/)
 - [Instaclustr](https://www.instaclustr.com/careers/)
 - [Internet Systems Consortium (ISC)](https://www.isc.org/careers/)
+- [Klara](https://klarasystems.com/careers/)
 - [LanguageTooler](https://languagetool.org/careers)
 - [Linaro](https://www.linaro.org/careers/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
