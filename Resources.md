@@ -115,6 +115,13 @@ These organisations connect individuals with potential employers or customers.
 - [Samba support](https://www.samba.org/samba/support/)
 - [XMPP service providers](https://xmpp.work/add-listing/)
 
+## Hosting
+
+These organisations connect providers with people who need hosting.
+
+- [Debian hosting](https://wiki.debian.org/DebianHosting)
+- [XMPP service providers](https://xmpp.work/add-listing/)
+
 ## Employment
 
 When (re-)negotiating employment contracts with employers or customers,
