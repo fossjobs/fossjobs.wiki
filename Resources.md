@@ -228,6 +228,7 @@ These organisations fund larger projects or list organisations who do.
 - [QGIS](https://blog.qgis.org/category/qgis-grant-programme/)
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
 - [Ruby Together](https://rubytogether.org/)
+- [Sovereign Tech Fund](https://sovereigntechfund.de/en.html)
 - [Wikimedia](https://meta.wikimedia.org/wiki/Grants:Project)
 
 ## Bounties
