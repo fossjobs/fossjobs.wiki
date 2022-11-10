@@ -52,6 +52,14 @@ These resources list more paid and unpaid internships:
 
 - [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
+## Events
+
+A few events are FOSS job focused or have a way of discovering FOSS jobs or relevant companies.
+
+- [ULYSSIS Open Source Job Fair](https://opensourcejobfair.be/): a yearly event in Leuven, Belgium, usually in March with a diverse group of FOSS companies offering FOSS jobs (sometimes also student jobs and internships)
+- [FOSDEM Job Corner](https://fosdem.org/practical/jobcorner/): during FOSDEM (a yearly FOSSH conference at the beginning of February) there's a corner where companies can put flyers/posters for their FOSS jobs
+- [DebConf Job Fair](https://debconf22.debconf.org/schedule/job-fair/): during DebConf there's often a Job Fair component as part of [sponsoring](https://debconf22.debconf.org/sponsors/become-a-sponsor/)
+
 ## Job aggregators
 
 These resources aggregate jobs from various sources and present them to the public.
