@@ -1,3 +1,6 @@
+* auto-gen TOC:
+{:toc}
+
 All resources below are related to paid FOSS work in some way.
 
 ## Overviews
