@@ -237,6 +237,7 @@ These organisations fund larger projects or list organisations who do.
 - [RIPE NCC](https://www.ripe.net/support/cpf/)
 - [Ruby Together](https://rubytogether.org/)
 - [Sovereign Tech Fund](https://sovereigntechfund.de/en.html)
+- [Spotify FOSS Fund](https://engineering.atspotify.com/2022/04/announcing-the-spotify-foss-fund/)
 - [Wikimedia](https://meta.wikimedia.org/wiki/Grants:Project)
 
 ## Bounties
