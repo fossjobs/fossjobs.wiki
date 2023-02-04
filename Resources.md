@@ -186,6 +186,7 @@ These organisations work primarily with free software, and often hire people.
 - [Ondsel](https://ondsel.com/careers/)
 - [Open Collective](https://opencollective.com/hiring)
 - [OpenCraft](https://opencraft.com/)
+- [OpenNebula Systems](https://careers.opennebula.io/)
 - [Open Tech Strategies](https://opentechstrategies.com/#jobs)
 - [Pengutronix](https://pengutronix.de/en/jobs.html)
 - [Protocol Labs](https://protocol.ai/join/)
