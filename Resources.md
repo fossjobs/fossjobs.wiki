@@ -51,6 +51,7 @@ These organisations have unpaid mentoring programs:
 These resources list more paid and unpaid internships:
 
 - [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
+- [20+ Open Source Internship Programs You Can Apply To](https://navendu.me/posts/open-source-internship-programs/)
 
 ## Events
 
