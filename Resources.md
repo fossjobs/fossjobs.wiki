@@ -129,6 +129,7 @@ These organisations connect individuals with potential employers or customers.
 These organisations connect providers with people who need hosting.
 
 - [Debian hosting](https://wiki.debian.org/DebianHosting)
+- [Nextcloud hosting](https://github.com/nextcloud/providers)
 - [XMPP service providers](https://xmpp.work/add-listing/)
 
 ## Employment
