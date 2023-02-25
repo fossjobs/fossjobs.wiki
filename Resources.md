@@ -59,7 +59,7 @@ A few events are FOSS job focused or have a way of discovering FOSS jobs or rele
 
 - [ULYSSIS Open Source Job Fair](https://opensourcejobfair.be/): a yearly event in Leuven, Belgium, usually in March with a diverse group of FOSS companies offering FOSS jobs (sometimes also student jobs and internships)
 - [FOSDEM Job Corner](https://fosdem.org/practical/jobcorner/): during FOSDEM (a yearly FOSSH conference at the beginning of February) there's a corner where companies can put flyers/posters for their FOSS jobs
-- [DebConf Job Fair](https://debconf22.debconf.org/schedule/job-fair/): during DebConf there's often a Job Fair component as part of [sponsoring](https://debconf22.debconf.org/sponsors/become-a-sponsor/)
+- [DebConf Job Fair](https://debconf23.debconf.org/schedule/job-fair/): during DebConf there's often a Job Fair component as part of [sponsoring](https://debconf22.debconf.org/sponsors/become-a-sponsor/)
 
 ## Job aggregators
 
