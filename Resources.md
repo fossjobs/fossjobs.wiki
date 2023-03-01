@@ -267,6 +267,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 
 These resources provide platforms for stable income through recurrent donations or other payments.
 
+- [Thanks.dev](https://thanks.dev/)
 - [GitHub sponsors](https://github.com/sponsors)
 - [Flattr](https://flattr.com/)
 - [Flossbank](https://flossbank.com/)
@@ -277,6 +278,6 @@ These resources provide platforms for stable income through recurrent donations 
 - [Snowdrift](https://snowdrift.coop/)
 - [StackAid](https://www.stackaid.us/)
 - [Tidelift](https://tidelift.com/)
-- [Thanks.dev](https://thanks.dev/)
+
 
 [ContractPatch]: https://sfconservancy.org/contractpatch/
