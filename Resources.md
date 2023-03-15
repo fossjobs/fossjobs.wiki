@@ -41,6 +41,7 @@ These resources relate to internships.
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
+- [FICCI: XR Open Source Fellowship Program (XROS)](https://xrosfellowship.ficci.in/)
 
 These organisations have unpaid mentoring programs:
 
