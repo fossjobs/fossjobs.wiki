@@ -73,7 +73,6 @@ Generic free software jobs:
   ([RSS feed](https://www.fsf.org/resources/jobs/RSS/))
   (monthly fee to list jobs)
 - [Python Job Board](https://www.python.org/jobs/)
-- [@JobsOpenSource](https://twitter.com/jobsopensource)
 - [Open Source Design jobs](https://opensourcedesign.net/jobs/)
 - [Open Source JobHub](https://opensourcejobhub.com/)
   (fee to list jobs)
