@@ -247,6 +247,7 @@ These organisations fund larger projects or list organisations who do.
 
 These resources advertise tasks backed by money contributed by multiple parties.
 
+- [BOSS](https://www.boss.dev/)
 - [Bountysource](https://www.bountysource.com/)
 - [Cppcheck](https://trac.cppcheck.net/#Bounty)
 - [FOSS Factory](https://www.fossfactory.org/)
