@@ -111,6 +111,7 @@ These organisations connect individuals with potential employers or customers.
 - [coreboot consultants](https://www.coreboot.org/consulting.html)
 - [Debian consultants](https://www.debian.org/consultants/info)
 - [GlusterFS Professional Support](https://www.gluster.org/community/consultants/)
+- [KDE e.V. Trusted IT Consulting Firms](https://ev.kde.org/consultants_join/)
 - [Linux Lancers](https://linux-lancers.com/)
 - [Linux Vendor Firmware Service](https://fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
