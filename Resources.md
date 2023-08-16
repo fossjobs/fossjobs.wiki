@@ -234,6 +234,7 @@ These organisations fund larger projects or list organisations who do.
 - [FreeBSD Foundation](https://freebsdfoundation.org/get-involved/project-proposal-overview/)
 - [Freexian Debian Project Funding](https://freexian-team.pages.debian.net/project-funding/)
 - [FUTO Grants](https://futo.org/grants/)
+- [GitHub Accelerator](https://accelerator.github.com/)
 - [Icculus Microgrant](https://icculus.org/microgrant/)
 - [Libre Endowment Fund](https://www.fdl-lef.org/process/)
 - [Linux Australia](https://linux.org.au/grants-program/)
