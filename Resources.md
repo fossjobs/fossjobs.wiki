@@ -268,6 +268,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [SerenityOS](https://serenityos.org/bounty/)
 - [urllib3](https://urllib3.readthedocs.io/en/latest/contributing.html#getting-paid-for-your-contributions)
 - [Xiph](https://wiki.xiph.org/Bounties)
+- [Bounties community on lemmy.ml](https://lemmy.ml/c/bugbounties)
 
 ## Patronage
 
