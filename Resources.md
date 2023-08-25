@@ -250,6 +250,7 @@ These organisations fund larger projects or list organisations who do.
 - [Sovereign Tech Fund](https://sovereigntechfund.de/en.html)
 - [Spotify FOSS Fund](https://engineering.atspotify.com/2022/04/announcing-the-spotify-foss-fund/)
 - [Wikimedia](https://meta.wikimedia.org/wiki/Grants:Project)
+- [Gitcoin](https://gitcoin.co/)
 
 ## Bounties
 
@@ -259,7 +260,6 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [Cppcheck](https://trac.cppcheck.net/#Bounty)
 - [FOSS Factory](https://www.fossfactory.org/)
 - [Ghostscript](https://ghostscript.com/Bug_bounty_program.html)
-- [Gitcoin](https://gitcoin.co/)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [huntr](https://huntr.dev/)
 - [IssueHunt](https://issuehunt.io/)
