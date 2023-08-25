@@ -123,6 +123,7 @@ These organisations connect individuals with potential employers or customers.
 - [PowerDNS Certified Consultants](https://www.powerdns.com/certified-consultants.html)
 - [Ringer](https://www.ringerhq.com/)
 - [Samba support](https://www.samba.org/samba/support/)
+- [Varnish business](https://varnish-cache.org/business/)
 - [Xapian support](https://xapian.org/support)
 - [XMPP service providers](https://xmpp.work/add-listing/)
 
