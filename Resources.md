@@ -116,6 +116,7 @@ These organisations connect individuals with potential employers or customers.
 - [Linux Vendor Firmware Service](https://fwupd.org/lvfs/docs/consulting)
 - [LWN writers](https://lwn.net/op/AuthorGuide.lwn)
 - [Mailman services](https://wiki.list.org/DOC/Do%20you%20offer%20Mailman%20hosting%2C%20consulting%2C%20or%20contractor%20services%3F)
+- [MINIX 3 consulting](https://wiki.minix3.org/doku.php?id=www:community:consultants)
 - [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
 - [PostgreSQL Professional Services](https://www.postgresql.org/support/professional_support/)
