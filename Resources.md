@@ -154,7 +154,6 @@ These organisations work primarily with free software, and often hire people.
 - [Bitwarden](https://bitwarden.com/careers/#open-positions)
 - [Blender](https://www.blender.org/jobs/)
 - [Bootlin](https://bootlin.com/company/careers/)
-- [Calyx Institute](https://calyxinstitute.org/internal/job-postings)
 - [Canonical](https://canonical.com/careers/all)
 - [Catalyst](https://www.catalyst.net.nz/careers)
 - [Chef](https://www.chef.io/careers)
