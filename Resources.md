@@ -161,7 +161,6 @@ These organisations work primarily with free software, and often hire people.
 - [CodeWeavers](https://www.codeweavers.com/about/jobs)
 - [Collabora](https://www.collabora.com/careers.html)
 - [Creative Commons](https://creativecommons.org/about/team/opportunities/)
-- [Credativ](https://www.credativ.com/career/)
 - [CZ.NIC](https://www.nic.cz/page/321/career-in-cznic/)
 - [/e/ Foundation](https://doc.e.foundation/jobs)
 - [Endless OS](https://endlessos.com/careers/)
