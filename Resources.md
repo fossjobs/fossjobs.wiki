@@ -176,7 +176,7 @@ These organisations work primarily with free software, and often hire people.
 - [LanguageTooler](https://languagetool.org/careers)
 - [Linaro](https://www.linaro.org/careers/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
-- [Linutronix](https://linutronix.de/en/jobs/jobs.php)
+- [Linutronix](https://www.linutronix.de/company/career.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [LulzBot](https://www.lulzbot.com/jobs)
 - [MapBox](https://www.mapbox.com/careers/)
