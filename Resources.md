@@ -157,6 +157,7 @@ These organisations work primarily with free software, and often hire people.
 - [Canonical](https://canonical.com/careers/all)
 - [Catalyst](https://www.catalyst.net.nz/careers)
 - [Chef](https://www.chef.io/careers)
+- [Code Synthesis](https://codesynthesis.com/company/jobs.xhtml)
 - [Codethink](https://www.codethink.co.uk/join-us.html)
 - [CodeWeavers](https://www.codeweavers.com/about/jobs)
 - [Collabora](https://www.collabora.com/careers.html)
