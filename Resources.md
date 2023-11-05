@@ -186,6 +186,7 @@ These organisations work primarily with free software, and often hire people.
 - [Mattermost](https://mattermost.com/careers/)
 - [Moodle HQ](https://moodle.com/careers/)
 - [Mozilla](https://careers.mozilla.org/)
+- [Murena](https://murena.com/jobs/)
 - [Nexedi](https://www.nexedi.com/jobs)
 - [Nextcloud](https://nextcloud.com/jobs/)
 - [NV Access](https://www.nvaccess.org/category/careers/)
