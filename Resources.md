@@ -40,6 +40,7 @@ These resources relate to internships.
 - [OMP: Internships](https://www.openmainframeproject.org/projects/mentorship-program "Open Mainframe Project")
 - [Outreachy](https://www.outreachy.org/): Internships for underrepresented people in tech
 - [Rail Girls: Summer of Code (SoC)](https://railsgirlssummerofcode.org/)
+- [ReactOS Scholarships](https://reactos.org/contributing/#paid-jobs)
 - [Software Heritage Internships](https://wiki.softwareheritage.org/wiki/Internships)
 - [X.Org: Endless Vacation of Code (EVoC)](https://www.x.org/wiki/XorgEVoC/)
 - [FICCI: XR Open Source Fellowship Program (XROS)](https://xrosfellowship.ficci.in/)
@@ -121,6 +122,7 @@ These organisations connect individuals with potential employers or customers.
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
 - [PostgreSQL Professional Services](https://www.postgresql.org/support/professional_support/)
 - [PowerDNS Certified Consultants](https://www.powerdns.com/certified-consultants.html)
+- [ReactOS Contracted work](https://reactos.org/contributing/#paid-jobs)
 - [Ringer](https://www.ringerhq.com/)
 - [Samba support](https://www.samba.org/samba/support/)
 - [Varnish business](https://varnish-cache.org/business/)
