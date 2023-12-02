@@ -182,6 +182,7 @@ These organisations work primarily with free software, and often hire people.
 - [LanguageTooler](https://languagetool.org/careers)
 - [Linaro](https://www.linaro.org/careers/)
   ([RSS feed](https://linaro.recruiterbox.com/jobfeeds/Linaro))
+- [Linphone](https://linphone.org/jobs)
 - [Linutronix](https://www.linutronix.de/company/career.php)
 - [Linux Foundation](https://www.linuxfoundation.org/about/careers/)
 - [LulzBot](https://www.lulzbot.com/jobs)
