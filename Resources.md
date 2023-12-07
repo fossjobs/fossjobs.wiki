@@ -271,6 +271,7 @@ These resources advertise tasks backed by money contributed by multiple parties.
 - [huntr](https://huntr.dev/)
 - [IssueHunt](https://issuehunt.io/)
 - [KDE Sponsored Work](https://discuss.kde.org/c/development/sponsored-work/31)
+- [Lazarus](https://wiki.lazarus.freepascal.org/Bounties)
 - [OBS Studio](https://github.com/obsproject/obs-studio/wiki/OBS-Project-Bounty-Program)
 - [Rysolv](https://rysolv.com/)
 - [SerenityOS](https://serenityos.org/bounty/)
