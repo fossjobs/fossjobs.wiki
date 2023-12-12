@@ -170,6 +170,7 @@ These organisations work primarily with free software, and often hire people.
 - [Endless OS](https://endlessos.com/careers/)
 - [Endocode](https://endocode.com/jobs/)
 - [Foundation for Public Code](https://publiccode.net/careers/)
+- [Frama-C](https://frama-c.com/html/jobs.html)
 - [FusionDirectory](https://www.fusiondirectory.org/jobs/)
 - [GNUKhata](https://gnukhata.org/)
 - [Gradle](https://gradle.com/careers/)
