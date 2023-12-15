@@ -120,6 +120,7 @@ These organisations connect individuals with potential employers or customers.
 - [MINIX 3 consulting](https://wiki.minix3.org/doku.php?id=www:community:consultants)
 - [Moodle Partners](https://moodle.com/become-moodle-partner/)
 - [Octave support](https://www.gnu.org/software/octave/commercial-support.html)
+- [OpenStack Marketplace](https://www.openstack.org/marketplace/)
 - [PostgreSQL Professional Services](https://www.postgresql.org/support/professional_support/)
 - [PowerDNS Certified Consultants](https://www.powerdns.com/certified-consultants.html)
 - [ReactOS Contracted work](https://reactos.org/contributing/#paid-jobs)
