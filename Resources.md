@@ -86,7 +86,6 @@ Generic free software jobs:
 - [Digital Rights Job Board](https://www.digitalrights.community/job-board)
 - [RISC-V Careers](https://riscv.org/careers/)
 - [GNOME-Related Jobs](https://foundation.gnome.org/jobs/)
-- [Fossfox](https://fossfox.com/)
 
 Linux-specific:
 - [debian-jobs mailing list](https://lists.debian.org/debian-jobs/)
