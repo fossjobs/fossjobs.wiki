@@ -266,7 +266,6 @@ These resources advertise tasks backed by money contributed by multiple parties.
 
 - [BOSS](https://www.boss.dev/)
 - [Cppcheck](https://trac.cppcheck.net/#Bounty)
-- [FOSS Factory](https://www.fossfactory.org/)
 - [Ghostscript](https://ghostscript.com/Bug_bounty_program.html)
 - [Google Security Patch Rewards](https://www.google.com/about/appsecurity/patch-rewards/)
 - [huntr](https://huntr.dev/)
