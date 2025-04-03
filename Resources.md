@@ -215,6 +215,7 @@ These organisations work primarily with free software, and often hire people.
 - [Tails](https://tails.boum.org/jobs/)
 - [Thunderbird](https://www.thunderbird.net/careers/)
 - [Tor Project](https://www.torproject.org/about/jobs/)
+- [Typst](https://typst.app/jobs/)
 - [Univention](https://www.univention.com/about-us/careers/vacancies/)
 - [Wire](https://wire.com/en/jobs)
 - [Wikimedia Foundation](https://wikimediafoundation.org/about/jobs/)
