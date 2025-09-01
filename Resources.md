@@ -18,7 +18,7 @@ They are similar to this page, but more detailed and comprehensive.
 
 These resources provide details of particular areas of open source funding:
 
-- [So you've decided to start a free software consultancy...](https://ariadne.space/2022/08/11/so-youve-decided-to-start-a-free-software-consultancy.../)
+- [So you've decided to start a free software consultancy...](https://ariadne.space/2022/08/10/so-youve-decided-to-start.html)
   by [Ariadne Conill](https://ariadne.space/)
 
 ## Internships
